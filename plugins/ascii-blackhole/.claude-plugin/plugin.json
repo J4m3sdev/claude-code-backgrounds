@@ -1,0 +1,9 @@
+{
+  "name": "ascii-blackhole",
+  "version": "0.1.0",
+  "description": "A glowing ASCII disk turning around a black hole, its far side bent over the shadow, with a thin ring of light and stars curving past",
+  "author": {
+    "name": "J4m3sdev"
+  },
+  "license": "MIT"
+}

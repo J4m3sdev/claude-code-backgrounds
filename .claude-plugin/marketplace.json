@@ -16,6 +16,31 @@
       "name": "background",
       "source": "./plugins/background",
       "description": "A black field of tiny dots, printed like a halftone, where soft drifting clouds make them grow and brighten to white, behind frosted glass"
+    },
+    {
+      "name": "ascii-aurora",
+      "source": "./plugins/ascii-aurora",
+      "description": "Green and violet ASCII aurora curtains rippling slowly over a dark mountain ridge, under twinkling stars"
+    },
+    {
+      "name": "ascii-blackhole",
+      "source": "./plugins/ascii-blackhole",
+      "description": "A glowing ASCII disk turning around a black hole, its far side bent over the shadow, with a thin ring of light and stars curving past"
+    },
+    {
+      "name": "ascii-ocean",
+      "source": "./plugins/ascii-ocean",
+      "description": "A calm night sea of ASCII waves rolling under a low moon, with a shimmering silver path of moonlight across the water"
+    },
+    {
+      "name": "halftone-moon",
+      "source": "./plugins/halftone-moon",
+      "description": "A large moon printed as a halftone of round dots, slowly passing from full to crescent and back as the light swings around it"
+    },
+    {
+      "name": "ascii-lava",
+      "source": "./plugins/ascii-lava",
+      "description": "Soft blobs of ASCII lava rising, sinking and merging like a lava lamp, amber where hot and magenta where cool, on deep plum"
     }
   ]
 }

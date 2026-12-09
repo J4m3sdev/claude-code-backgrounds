@@ -1,0 +1,14 @@
+{
+  "shader": "hooks/moon.ts",
+  "mode": "dots",
+  "cell": [
+    7,
+    7
+  ],
+  "dotChars": " ·•●",
+  "dotGain": 1.4,
+  "time": 22,
+  "screenshotTime": 22,
+  "out": "hooks/still.js",
+  "colors": 6
+}

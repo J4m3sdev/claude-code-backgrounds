@@ -1,0 +1,9 @@
+{
+  "shader": "hooks/ocean.ts",
+  "mode": "glyph",
+  "glyphs": " .-~=*+oO#%@_",
+  "time": 30,
+  "screenshotTime": 30,
+  "out": "hooks/still.js",
+  "colors": 8
+}
