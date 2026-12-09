@@ -16,6 +16,11 @@
       "name": "background",
       "source": "./plugins/background",
       "description": "A black field of tiny dots, printed like a halftone, where soft drifting clouds make them grow and brighten to white, behind frosted glass"
+    },
+    {
+      "name": "ascii-aurora",
+      "source": "./plugins/ascii-aurora",
+      "description": "Green and violet ASCII aurora curtains rippling slowly over a dark mountain ridge, under twinkling stars"
     }
   ]
 }

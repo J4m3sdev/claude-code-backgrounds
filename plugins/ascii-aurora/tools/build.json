@@ -1,0 +1,9 @@
+{
+  "shader": "hooks/aurora.ts",
+  "mode": "glyph",
+  "glyphs": " .:|I^%+*",
+  "time": 60,
+  "screenshotTime": 60,
+  "out": "hooks/still.js",
+  "colors": 8
+}
