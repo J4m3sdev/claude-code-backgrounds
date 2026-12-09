@@ -12,9 +12,10 @@ A Claude Code plugin marketplace of animated background themes for the Claude de
 | `ascii-blackhole` | A glowing disk of amber characters turns around a black hole, its far side bent up over the shadow, with a thin ring of light and dim stars curving past. The accent is amber (`#FFB45A`). |
 | `ascii-ocean` | A calm night sea of `~` and `-` rolls toward you under a low moon, which lays a shimmering silver path of glints across the water. The accent is moonlit blue (`#86B6F0`). |
 | `halftone-moon` | A large moon printed as a halftone of warm white dots, with dark seas and craters, slowly passing from full to crescent and back over five minutes. The accent is pale gold (`#D9CBA8`). |
+| `ascii-lava` | Soft blobs of lava, drawn in characters, rise, sink and merge like a lava lamp, amber where hot and magenta where cool, on deep plum. The accent is warm pink (`#FF6F91`). |
 
 All of them are dark-only. Each plugin has its own README with how it is drawn and how to change it:
-[`plugins/ascii-galaxy`](plugins/ascii-galaxy/README.md), [`plugins/background`](plugins/background/README.md), [`plugins/ascii-aurora`](plugins/ascii-aurora/README.md), [`plugins/ascii-blackhole`](plugins/ascii-blackhole/README.md), [`plugins/ascii-ocean`](plugins/ascii-ocean/README.md) and [`plugins/halftone-moon`](plugins/halftone-moon/README.md).
+[`plugins/ascii-galaxy`](plugins/ascii-galaxy/README.md), [`plugins/background`](plugins/background/README.md), [`plugins/ascii-aurora`](plugins/ascii-aurora/README.md), [`plugins/ascii-blackhole`](plugins/ascii-blackhole/README.md), [`plugins/ascii-ocean`](plugins/ascii-ocean/README.md), [`plugins/halftone-moon`](plugins/halftone-moon/README.md) and [`plugins/ascii-lava`](plugins/ascii-lava/README.md).
 
 ### Screenshots
 
@@ -46,6 +47,10 @@ _Screenshot placeholder: background_
 
 ![halftone-moon](docs/screenshots/halftone-moon.png)
 
+**ascii-lava**
+
+![ascii-lava](docs/screenshots/ascii-lava.png)
+
 ## Install
 
 In a terminal:
@@ -63,6 +68,7 @@ For example:
 /plugin install ascii-blackhole --marketplace J4m3sdev/claude-code-backgrounds
 /plugin install ascii-ocean --marketplace J4m3sdev/claude-code-backgrounds
 /plugin install halftone-moon --marketplace J4m3sdev/claude-code-backgrounds
+/plugin install ascii-lava --marketplace J4m3sdev/claude-code-backgrounds
 ```
 
 In the desktop app: click **+** next to the prompt box, choose **Plugins**, choose **Add marketplace**, enter `J4m3sdev/claude-code-backgrounds`, then choose **Add plugin** for the background you want.

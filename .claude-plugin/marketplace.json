@@ -36,6 +36,11 @@
       "name": "halftone-moon",
       "source": "./plugins/halftone-moon",
       "description": "A large moon printed as a halftone of round dots, slowly passing from full to crescent and back as the light swings around it"
+    },
+    {
+      "name": "ascii-lava",
+      "source": "./plugins/ascii-lava",
+      "description": "Soft blobs of ASCII lava rising, sinking and merging like a lava lamp, amber where hot and magenta where cool, on deep plum"
     }
   ]
 }

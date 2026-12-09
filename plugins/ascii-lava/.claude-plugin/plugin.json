@@ -1,0 +1,9 @@
+{
+  "name": "ascii-lava",
+  "version": "0.1.0",
+  "description": "Soft blobs of ASCII lava rising, sinking and merging like a lava lamp, amber where hot and magenta where cool, on deep plum",
+  "author": {
+    "name": "J4m3sdev"
+  },
+  "license": "MIT"
+}
