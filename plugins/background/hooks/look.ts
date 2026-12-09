@@ -2,33 +2,13 @@ import type { ThemeSetArgs } from 'claude-code'
 
 import { makeColors } from './make-colors.js'
 
-// 0.10.0 (2026-11-16). James asked for an animated dot-matrix background ("can we do this bacground for claude
-// code?"), then "no no purple just the black", then showed a reference: "THATS THE STYLE". So: a near-black screen
-// of small square gray dots, dithered, with cloud-shaped dark voids where the dots thin out and vanish, drifting
-// slowly from bottom-left to top-right, plus a faint lighter wave every 36 s. The picture is dots-scene.ts, made by
-// tools/gen-dots.js. The forest (0.9.0) stays in forest-scene.ts and in
-// ~/.claude/backups/coast-background-switch-20261114/background-0.9.0.
-// 0.11.0 (2026-11-17). James: "can we make it smoother you think?". Same look, drawn a cheaper way (the dither is
-// built ahead of time and the voids move one dot at a time), so it now changes 8 times a second instead of 2 for
-// about the same work.
-// 0.12.0 (2026-11-17). James: "i dont mind my mac ork harder i just want it as smooth as possible". The voids now
-// glide continuously (no steps): the dots and dither patterns stay fixed on the grid and only the voids' clipped
-// outlines move, so a passing edge eats into a dot gradually. The app redraws it as often as the screen allows.
-// 0.13.0 (2026-11-17). James: "a lot better but maybe zoom out no?". Everything a third smaller (dots 4 units apart
-// instead of 6), with 16 smaller voids spread evenly across the window.
-// 0.14.0 (2026-11-17), inverted, from James's written brief: near-black with tiny faint dots at rest; where the waves
-// are strong the dots grow and brighten through a gray ramp to white, fading out gradually (smoothstep); flowing
-// braided bands and ring-like ripples instead of round islands; about a quarter of the window lit; a slow drift from
-// bottom-left to top-right with each strand swelling and fading on a 10 to 16 s cycle. Glass: blur 36 and a
-// near-black fill at 85%; the app draws the panel border from the theme as white at 10%, about #29292B on that fill.
-// 0.15.0 (2026-11-17). James: "you need to think like looking strait up at the clouds". Same dots, ramp and glass;
-// the waves became clouds as seen lying on your back: soft heaps with scalloped, cauliflower edges, grey rims and
-// white middles, in three layers (far: small, faint, slow; near: big, bright, faster) drifting from bottom-left to
-// top-right, each slowly churning and changing shape. The dots stay fixed on the grid while the clouds pass over.
-// 0.16.0 (2026-11-17). James: "can we upgrade the background", after adding the frontend-design skill. Same clouds,
-// now printed as a true halftone: each dot sizes and brightens itself smoothly to the cloud above it, so the light
-// fades evenly from rim to core instead of the seven stepped gray bands of 0.15.0. Pure black between the dots. The
-// motion is CSS, so it stops when the Mac's Reduce Motion setting is on. About the same drawing work as 0.15.0.
+// The look for this background: a near-black screen of small dots on a fixed grid, printed like a halftone.
+// Soft clouds drift over the dots from bottom-left to top-right in three layers (far clouds small and gray, near
+// ones larger and brighter). Under a cloud each dot grows and brightens smoothly toward white, fading evenly from the
+// cloud's rim to its core, with pure black between the dots. The picture itself is the SVG in dots-scene.ts, built by
+// tools/gen-dots.js; its motion is CSS, so it stops when the system's Reduce Motion setting is on. This file sets
+// the scene id, the app colors (dark only) and the frosted glass over the sidebar and prompt box.
+// An older forest scene is kept in forest-scene.ts and is not used by default.
 
 export const SCENE = 'dot-field'
 export const SCENE_ALT = 'A black field of tiny dots, printed like a halftone, where soft drifting clouds make the dots grow and brighten to white'

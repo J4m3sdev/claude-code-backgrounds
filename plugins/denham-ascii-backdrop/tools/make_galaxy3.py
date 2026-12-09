@@ -191,7 +191,7 @@ for i, (x, y, ang, dist, per, dl) in enumerate(SHOOTERS):
                  f'<tspan fill-opacity=".8">==</tspan><tspan font-size="15" fill="#FFFFFF">*</tspan></text></g></g>')
 shoot = ''.join(shoot)
 
-# ---------- mini Claude in a space suit ----------
+# ---------- block-character art layer (unused: ASTRO is left empty) ----------
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from astro_art import ART, PUFF, colour
 AC = {'su': '#EEF2FA', 'cl': '#D97757', 'ant': '#9CC0FF', 'pn': '#7C9DFF', 'gl': '#FFFFFF'}
@@ -215,7 +215,7 @@ def art_layers(rows, colfn, cls_prefix):
     return ''.join(o)
 aw, ah = len(ART[0]) * CW, len(ART) * CH
 astro_body = art_layers(ART, colour, 'a-')
-ASTRO = ''  # little Claude is drawn by the GPU shader (hooks/spin.ts), as crisp pixel art
+ASTRO = ''  # no character-art layer in the shipped scene
 
 css = f"""
 text{{font-family:monospace;font-size:10px;white-space:pre}}

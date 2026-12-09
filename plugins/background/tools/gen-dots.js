@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// 0.16.0 (James, 2026-11-17: "can we upgrade the background", after adding the frontend-design skill).
+// Builds the halftone dot-field backdrop SVG: drifting clouds over a fixed dot grid.
 // Moonlit clouds seen lying on your back, printed as a true halftone: every dot on the fixed 4-unit grid sizes and
 // brightens itself smoothly to the cloud above it, instead of the seven stepped gray bands of 0.15.0.
 // How:

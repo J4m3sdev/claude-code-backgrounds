@@ -2,5 +2,8 @@
   "name": "denham-ascii-backdrop",
   "version": "0.1.0",
   "description": "Denham Labs look: an animated ASCII galaxy behind the conversation, on black and bone with a blue accent.",
+  "author": {
+    "name": "J4m3sdev"
+  },
   "license": "MIT"
 }
