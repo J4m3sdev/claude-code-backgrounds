@@ -1,0 +1,21 @@
+{
+  "name": "claude-code-backgrounds",
+  "owner": {
+    "name": "J4m3sdev"
+  },
+  "metadata": {
+    "description": "Animated background themes for the Claude desktop app, installable with one line."
+  },
+  "plugins": [
+    {
+      "name": "denham-ascii-backdrop",
+      "source": "./plugins/denham-ascii-backdrop",
+      "description": "Three slowly turning ASCII galaxies in blue-white and violet, with twinkling and shooting stars and a blue accent"
+    },
+    {
+      "name": "background",
+      "source": "./plugins/background",
+      "description": "A black field of tiny dots, printed like a halftone, where soft drifting clouds make them grow and brighten to white, behind frosted glass"
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+# claude-code-backgrounds
+
+A Claude Code plugin marketplace of animated background themes for the Claude desktop app. Each background is one plugin, and you can install any of them with one line.
+
+## The backgrounds
+
+| Plugin | What it looks like |
+| --- | --- |
+| `denham-ascii-backdrop` | Three slowly turning ASCII galaxies in blue-white and violet on black: a large barred spiral on the right, a small spiral at the lower left and an edge-on galaxy at the upper left. Twinkling stars, shooting stars and tiny distant galaxies fill the sky, and the accent color is blue (`#7C9DFF`). |
+| `background` | A black field of tiny dots, printed like a halftone. Soft clouds drift across it and make the dots grow and brighten to white. The sidebar and prompt box sit behind frosted glass, and the app colors are plain black and zinc gray. |
+
+Both are dark-only. Each plugin has its own README with how it is drawn and how to change it:
+[`plugins/denham-ascii-backdrop`](plugins/denham-ascii-backdrop/README.md) and [`plugins/background`](plugins/background/README.md).
+
+### Screenshots
+
+> Screenshots are coming. Placeholders below.
+
+**denham-ascii-backdrop**
+
+<!-- TODO: add screenshot, e.g. ![denham-ascii-backdrop](docs/screenshots/denham-ascii-backdrop.png) -->
+_Screenshot placeholder: denham-ascii-backdrop_
+
+**background**
+
+<!-- TODO: add screenshot, e.g. ![background](docs/screenshots/background.png) -->
+_Screenshot placeholder: background_
+
+## Install
+
+In a terminal:
+
+```
+/plugin install <name> --marketplace J4m3sdev/claude-code-backgrounds
+```
+
+For example:
+
+```
+/plugin install denham-ascii-backdrop --marketplace J4m3sdev/claude-code-backgrounds
+/plugin install background --marketplace J4m3sdev/claude-code-backgrounds
+```
+
+In the desktop app: click **+** next to the prompt box, choose **Plugins**, choose **Add marketplace**, enter `J4m3sdev/claude-code-backgrounds`, then choose **Add plugin** for the background you want.
+
+## Use one background at a time
+
+Each background sets the app's theme (its colors, glass and backdrop). If two are on, they fight over the theme and one overrides the other, so keep only one on at a time. Before you switch, turn the current one off.
+
+## Turn a background off
+
+In a terminal:
+
+```
+claude plugin disable <name>
+```
+
+Or remove it completely:
+
+```
+claude plugin uninstall <name>
+```
+
+In the desktop app: **+** next to the prompt box, **Plugins**, then turn the plugin off or remove it. Your normal theme comes back the next time a session starts.
+
+To see what is installed, run `claude plugin list`.
+
+## Repository layout
+
+```
+.claude-plugin/marketplace.json   the marketplace listing
+plugins/<name>/                   one folder per background
+  .claude-plugin/plugin.json      plugin manifest
+  hooks/                          the code the app loads (colors, scene, shader)
+  tools/                          scripts that rebuild the pictures
+  README.md                       what it looks like, how it's drawn, how to change it, how to turn it off
+```
+
+## License
+
+MIT. See [LICENSE](LICENSE). Copyright (c) 2026 J4m3sdev.
