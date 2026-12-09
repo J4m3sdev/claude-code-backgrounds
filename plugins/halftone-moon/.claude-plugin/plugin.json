@@ -1,0 +1,9 @@
+{
+  "name": "halftone-moon",
+  "version": "0.1.0",
+  "description": "A large moon printed as a halftone of round dots, slowly passing from full to crescent and back as the light swings around it",
+  "author": {
+    "name": "J4m3sdev"
+  },
+  "license": "MIT"
+}

@@ -31,6 +31,11 @@
       "name": "ascii-ocean",
       "source": "./plugins/ascii-ocean",
       "description": "A calm night sea of ASCII waves rolling under a low moon, with a shimmering silver path of moonlight across the water"
+    },
+    {
+      "name": "halftone-moon",
+      "source": "./plugins/halftone-moon",
+      "description": "A large moon printed as a halftone of round dots, slowly passing from full to crescent and back as the light swings around it"
     }
   ]
 }
