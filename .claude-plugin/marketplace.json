@@ -8,8 +8,8 @@
   },
   "plugins": [
     {
-      "name": "denham-ascii-backdrop",
-      "source": "./plugins/denham-ascii-backdrop",
+      "name": "ascii-galaxy",
+      "source": "./plugins/ascii-galaxy",
       "description": "Three slowly turning ASCII galaxies in blue-white and violet, with twinkling and shooting stars and a blue accent"
     },
     {

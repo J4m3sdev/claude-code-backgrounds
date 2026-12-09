@@ -1,0 +1,9 @@
+{
+  "name": "ascii-galaxy",
+  "version": "0.1.0",
+  "description": "Three slowly turning ASCII galaxies with twinkling and shooting stars and a blue accent",
+  "author": {
+    "name": "J4m3sdev"
+  },
+  "license": "MIT"
+}

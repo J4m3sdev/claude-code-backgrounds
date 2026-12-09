@@ -1,11 +1,11 @@
-# denham-ascii-backdrop
+# ascii-galaxy
 
 A background theme for the Claude desktop app: three slowly turning ASCII galaxies on black.
 
 ## Install
 
 ```
-/plugin install denham-ascii-backdrop --marketplace J4m3sdev/claude-code-backgrounds
+/plugin install ascii-galaxy --marketplace J4m3sdev/claude-code-backgrounds
 ```
 
 ## What it looks like
@@ -39,7 +39,7 @@ Check your changes with `claude plugin validate .` from this folder.
 ## How to turn it off
 
 ```
-claude plugin disable denham-ascii-backdrop
+claude plugin disable ascii-galaxy
 ```
 
-or `claude plugin uninstall denham-ascii-backdrop` to remove it. In the desktop app: **+** next to the prompt box, then **Plugins**, and turn it off there. Only one background should be on at a time, because each one sets the app's theme.
+or `claude plugin uninstall ascii-galaxy` to remove it. In the desktop app: **+** next to the prompt box, then **Plugins**, and turn it off there. Only one background should be on at a time, because each one sets the app's theme.

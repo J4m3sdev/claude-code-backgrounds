@@ -6,20 +6,20 @@ A Claude Code plugin marketplace of animated background themes for the Claude de
 
 | Plugin | What it looks like |
 | --- | --- |
-| `denham-ascii-backdrop` | Three slowly turning ASCII galaxies in blue-white and violet on black: a large barred spiral on the right, a small spiral at the lower left and an edge-on galaxy at the upper left. Twinkling stars, shooting stars and tiny distant galaxies fill the sky, and the accent color is blue (`#7C9DFF`). |
+| `ascii-galaxy` | Three slowly turning ASCII galaxies in blue-white and violet on black: a large barred spiral on the right, a small spiral at the lower left and an edge-on galaxy at the upper left. Twinkling stars, shooting stars and tiny distant galaxies fill the sky, and the accent color is blue (`#7C9DFF`). |
 | `background` | A black field of tiny dots, printed like a halftone. Soft clouds drift across it and make the dots grow and brighten to white. The sidebar and prompt box sit behind frosted glass, and the app colors are plain black and zinc gray. |
 
 Both are dark-only. Each plugin has its own README with how it is drawn and how to change it:
-[`plugins/denham-ascii-backdrop`](plugins/denham-ascii-backdrop/README.md) and [`plugins/background`](plugins/background/README.md).
+[`plugins/ascii-galaxy`](plugins/ascii-galaxy/README.md) and [`plugins/background`](plugins/background/README.md).
 
 ### Screenshots
 
 > Screenshots are coming. Placeholders below.
 
-**denham-ascii-backdrop**
+**ascii-galaxy**
 
-<!-- TODO: add screenshot, e.g. ![denham-ascii-backdrop](docs/screenshots/denham-ascii-backdrop.png) -->
-_Screenshot placeholder: denham-ascii-backdrop_
+<!-- TODO: add screenshot, e.g. ![ascii-galaxy](docs/screenshots/ascii-galaxy.png) -->
+_Screenshot placeholder: ascii-galaxy_
 
 **background**
 
@@ -37,7 +37,7 @@ In a terminal:
 For example:
 
 ```
-/plugin install denham-ascii-backdrop --marketplace J4m3sdev/claude-code-backgrounds
+/plugin install ascii-galaxy --marketplace J4m3sdev/claude-code-backgrounds
 /plugin install background --marketplace J4m3sdev/claude-code-backgrounds
 ```
 

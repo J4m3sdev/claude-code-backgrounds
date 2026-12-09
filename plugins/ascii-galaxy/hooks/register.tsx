@@ -3,9 +3,9 @@ import type { Register, ThemeSetArgs } from 'claude-code'
 import { makeColors } from './make-colors.js'
 import { SCENE } from './scene.js'
 
-// Denham Labs: black ground, bone-white words, a galaxy-blue accent.
+// ASCII Galaxy: black ground, bone-white words, a galaxy-blue accent.
 const { theme, problems } = makeColors({
-  label: 'Denham Labs',
+  label: 'ASCII Galaxy',
   only: 'dark',
   roles: { accent: '#7C9DFF', danger: '#d9534a', success: '#7fa868', warning: '#d6a24a', pro: '#b08fd0' },
   dark: {
@@ -25,7 +25,7 @@ const { theme, problems } = makeColors({
 
 const LOOK: ThemeSetArgs = {
   colors: theme,
-  backdrop: { scene: 'prometheus', glass: { blur: 10, tint: '#000000', opacity: 0.55 } },
+  backdrop: { scene: 'ascii-galaxy', glass: { blur: 10, tint: '#000000', opacity: 0.55 } },
 }
 
 export const register: Register = on => {
