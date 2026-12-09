@@ -74,6 +74,7 @@ plugins/<name>/                   one folder per background
   hooks/                          the code the app loads (colors, scene, shader)
   tools/                          scripts that rebuild the pictures
   README.md                       what it looks like, how it's drawn, how to change it, how to turn it off
+tools/                            shared scripts: preview a background's shader as a PNG, rebuild its still scene
 ```
 
 ## License
