@@ -26,6 +26,11 @@
       "name": "ascii-blackhole",
       "source": "./plugins/ascii-blackhole",
       "description": "A glowing ASCII disk turning around a black hole, its far side bent over the shadow, with a thin ring of light and stars curving past"
+    },
+    {
+      "name": "ascii-ocean",
+      "source": "./plugins/ascii-ocean",
+      "description": "A calm night sea of ASCII waves rolling under a low moon, with a shimmering silver path of moonlight across the water"
     }
   ]
 }
