@@ -9,9 +9,10 @@ A Claude Code plugin marketplace of animated background themes for the Claude de
 | `ascii-galaxy` | Three slowly turning ASCII galaxies in blue-white and violet on black: a large barred spiral on the right, a small spiral at the lower left and an edge-on galaxy at the upper left. Twinkling stars, shooting stars and tiny distant galaxies fill the sky, and the accent color is blue (`#7C9DFF`). |
 | `background` | A black field of tiny dots, printed like a halftone. Soft clouds drift across it and make the dots grow and brighten to white. The sidebar and prompt box sit behind frosted glass, and the app colors are plain black and zinc gray. |
 | `ascii-aurora` | Green and violet aurora curtains, drawn in characters, ripple slowly over two dark mountain ridges under twinkling stars. The accent is aurora green (`#5CE0A0`). |
+| `ascii-blackhole` | A glowing disk of amber characters turns around a black hole, its far side bent up over the shadow, with a thin ring of light and dim stars curving past. The accent is amber (`#FFB45A`). |
 
 All of them are dark-only. Each plugin has its own README with how it is drawn and how to change it:
-[`plugins/ascii-galaxy`](plugins/ascii-galaxy/README.md), [`plugins/background`](plugins/background/README.md) and [`plugins/ascii-aurora`](plugins/ascii-aurora/README.md).
+[`plugins/ascii-galaxy`](plugins/ascii-galaxy/README.md), [`plugins/background`](plugins/background/README.md), [`plugins/ascii-aurora`](plugins/ascii-aurora/README.md) and [`plugins/ascii-blackhole`](plugins/ascii-blackhole/README.md).
 
 ### Screenshots
 
@@ -31,6 +32,10 @@ _Screenshot placeholder: background_
 
 ![ascii-aurora](docs/screenshots/ascii-aurora.png)
 
+**ascii-blackhole**
+
+![ascii-blackhole](docs/screenshots/ascii-blackhole.png)
+
 ## Install
 
 In a terminal:
@@ -45,6 +50,7 @@ For example:
 /plugin install ascii-galaxy --marketplace J4m3sdev/claude-code-backgrounds
 /plugin install background --marketplace J4m3sdev/claude-code-backgrounds
 /plugin install ascii-aurora --marketplace J4m3sdev/claude-code-backgrounds
+/plugin install ascii-blackhole --marketplace J4m3sdev/claude-code-backgrounds
 ```
 
 In the desktop app: click **+** next to the prompt box, choose **Plugins**, choose **Add marketplace**, enter `J4m3sdev/claude-code-backgrounds`, then choose **Add plugin** for the background you want.

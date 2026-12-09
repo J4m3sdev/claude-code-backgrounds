@@ -21,6 +21,11 @@
       "name": "ascii-aurora",
       "source": "./plugins/ascii-aurora",
       "description": "Green and violet ASCII aurora curtains rippling slowly over a dark mountain ridge, under twinkling stars"
+    },
+    {
+      "name": "ascii-blackhole",
+      "source": "./plugins/ascii-blackhole",
+      "description": "A glowing ASCII disk turning around a black hole, its far side bent over the shadow, with a thin ring of light and stars curving past"
     }
   ]
 }

@@ -1,0 +1,9 @@
+{
+  "shader": "hooks/blackhole.ts",
+  "mode": "glyph",
+  "glyphs": " .:;+*oxO#%@",
+  "time": 40,
+  "screenshotTime": 40,
+  "out": "hooks/still.js",
+  "colors": 8
+}
