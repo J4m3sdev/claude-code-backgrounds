@@ -3,3 +3,6 @@
 status.json
 tsconfig.json
 .claude-plugin/types/
+
+# Local preview renders, never commit
+preview/
